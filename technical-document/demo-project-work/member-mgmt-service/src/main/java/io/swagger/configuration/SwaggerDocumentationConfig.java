@@ -33,7 +33,7 @@ public class SwaggerDocumentationConfig {
     public Docket customImplementation(){
         return new Docket(DocumentationType.SWAGGER_2)
                 .select()
-                    .apis(RequestHandlerSelectors.basePackage("org.jmk.bjjd.member.api")).paths(PathSelectors.regex("/member.*"))
+                    .apis(RequestHandlerSelectors.basePackage("org.jmk.bjjd.member.api")).paths(PathSelectors.regex("/v1/member.*"))
                     .build()
                 .directModelSubstitute(org.threeten.bp.LocalDate.class, java.sql.Date.class)
                 .directModelSubstitute(org.threeten.bp.OffsetDateTime.class, java.util.Date.class)
